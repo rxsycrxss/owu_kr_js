@@ -1,0 +1,92 @@
+:root {
+    --gap: 12px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #fafafa;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Автор */
+.user-block {
+    background: linear-gradient(180deg, #ffffff, #eef9ff);
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.04);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    min-width: 260px;
+    flex: 1;
+}
+
+/* Пост */
+.post-info {
+    background: #fff8ec;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.04);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    flex: 2;
+    min-width: 320px;
+}
+
+.post-info .title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.post-meta {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    color: #555;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Коментарі */
+h2.comments-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.comments-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--gap);
+    width: 100%;
+}
+
+.comment-block {
+    background: linear-gradient(180deg, #ffffff, #f7f7f7);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.comment-block strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.comment-block .email {
+    font-size: 13px;
+    color: #777;
+    margin-top: 8px;
+}

@@ -1,0 +1,72 @@
+:root{ --gap:12px; }
+*,*::before,*::after{ box-sizing:border-box; }
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #fafafa;
+}
+
+/* Інформація про користувача */
+.user-info{
+    background: #dff7ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.sub-block{
+    background: #eafcff;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+/* Сітка постів */
+.posts-container{
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--gap);
+    width:100%;
+    align-items: stretch;
+}
+
+.post-block{
+    background: linear-gradient(180deg,#ffffff,#fbfbfb);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-break: break-word;
+}
+
+.post-block a{
+    display: block;
+    margin-top: 10px;
+    background: #2196F3;
+    color: #fff;
+    padding: 8px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Кнопка завантаження постів */
+#load-posts-btn {
+    display: block;
+    width: 90%;
+    margin: 0 auto 18px;
+    padding: 12px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#load-posts-btn:hover { background: #45a049; }

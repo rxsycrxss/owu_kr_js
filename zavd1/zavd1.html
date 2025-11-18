@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Name/Value Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="card" role="application" aria-label="Name Value Manager">
+    <h1>Test</h1>
+
+    <div class="layout">
+        <div class="left">
+            <label for="nv-input">Name/Value Pair</label>
+            <input id="nv-input" type="text" placeholder="'Name=Value'" aria-describedby="format-hint">
+            <div class="error" id="error" aria-live="polite" style="display:none"></div>
+            <label for="nv-list" style="margin-top:14px">Name/Value Pair List</label>
+            <select id="nv-list" name="list" multiple aria-label="Name value list"></select>
+        </div>
+
+        <div class="right">
+            <div style="display:flex; gap:10px;">
+                <button id="add-btn" title="Add pair">Add</button>
+            </div>
+
+            <button id="sort-name-btn">Sort by Name</button>
+            <button id="sort-value-btn">Sort by Value</button>
+            <button id="delete-btn">Delete</button>
+
+        </div>
+    </div>
+</div>
+
+<script src="scripts/app.js"></script>
+</body>
+</html>
